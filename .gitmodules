@@ -1,0 +1,42 @@
+[submodule "gestion-projets-front"]
+	path = gestion-projets-front
+	url = https://github.com/themedworld/gestion-projets-front.git
+[submodule "backend-gestion-projets"]
+	path = backend-gestion-projets
+	url = https://github.com/themedworld/project_back.git
+[submodule "API/cv_parsing_microservice"]
+	path = API/cv_parsing_microservice
+	url = https://github.com/themedworld/Resume_parsing.git
+[submodule "API/candidate_scoring_microservice"]
+	path = API/candidate_scoring_microservice
+	url = https://github.com/themedworld/concditascore.git
+[submodule "API/search_company_info_employees"]
+	path = API/search_company_info_employees
+	url = https://github.com/themedworld/search-company.git
+[submodule "API/search_companies_by_domain"]
+	path = API/search_companies_by_domain
+	url = https://github.com/themedworld/domaintocompany.git
+[submodule "API/predict_industry_for_service"]
+	path = API/predict_industry_for_service
+	url = https://github.com/themedworld/predict-indistry.git
+[submodule "API/image_generation_microservice"]
+	path = API/image_generation_microservice
+	url = https://github.com/themedworld/imagegeneration.git
+[submodule "API/it_task_duration_estimator"]
+	path = API/it_task_duration_estimator
+	url = https://github.com/themedworld/taskhoursestimator.git
+[submodule "API/it_project_cost_estimator"]
+	path = API/it_project_cost_estimator
+	url = https://github.com/themedworld/costestimator.git
+[submodule "API/callcenter_task_duration_estimator"]
+	path = API/callcenter_task_duration_estimator
+	url = https://github.com/themedworld/callcenter-task-duration-estimator.git
+[submodule "API/callcenter_project_cost_estimator"]
+	path = API/callcenter_project_cost_estimator
+	url = https://github.com/themedworld/callcenter_project_cost_estimator.git
+[submodule "API/marketing_task_duration_estimator"]
+	path = API/marketing_task_duration_estimator
+	url = https://github.com/themedworld/marketing_task_estimator_api.git
+[submodule "API/marketing_project_cost_model"]
+	path = API/marketing_project_cost_model
+	url = https://github.com/themedworld/marketing_project_cost.git
